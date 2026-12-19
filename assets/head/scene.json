@@ -1,0 +1,208 @@
+{
+ "head": {
+  "model": "head.glb",
+  "art": "art.webp",
+  "art_open": "art_open.webp"
+ },
+ "rooms": "rooms.glb",
+ "places": "places.glb",
+ "cut": {
+  "n": [
+   0.0025,
+   0.94758,
+   -0.31949
+  ],
+  "d": 0.9767
+ },
+ "camera": {
+  "position": [
+   -2.0,
+   1.6,
+   5.2
+  ],
+  "target": [
+   0,
+   1.0,
+   0.05
+  ],
+  "fov": 30
+ },
+ "open": {
+  "position": [
+   -1.0,
+   2.6,
+   3.9
+  ],
+  "target": [
+   0,
+   1.0,
+   0.1
+  ],
+  "fov": 31
+ },
+ "bow": {
+  "pivot": [
+   0,
+   0.3,
+   0
+  ],
+  "deg": 24
+ },
+ "lid": {
+  "hinge": [
+   0,
+   0.866,
+   -0.5
+  ],
+  "deg": 112
+ },
+ "orbit": {
+  "center": [
+   0,
+   0.9,
+   0
+  ],
+  "depth": 0.85
+ },
+ "items": {
+  "monolito": {
+   "at": [
+    -0.252,
+    0.9,
+    0.2
+   ],
+   "scale": 0.42,
+   "turn": 18,
+   "hue": 30,
+   "top": 0.4,
+   "label": [
+    -46,
+    -6
+   ],
+   "labelNarrow": [
+    -36,
+    -4
+   ]
+  },
+  "blog": {
+   "at": [
+    0,
+    0.9,
+    0.2
+   ],
+   "scale": 0.5,
+   "turn": 0,
+   "hue": 155,
+   "top": 0.4,
+   "label": [
+    0,
+    -52
+   ],
+   "labelNarrow": [
+    10,
+    -46
+   ]
+  },
+  "postlinux": {
+   "at": [
+    0.252,
+    0.9,
+    0.2
+   ],
+   "scale": 0.55,
+   "turn": -18,
+   "hue": 255,
+   "top": 0.4,
+   "label": [
+    46,
+    -6
+   ],
+   "labelNarrow": [
+    40,
+    -88
+   ]
+  }
+ },
+ "clouds": [
+  {
+   "r": 1.5,
+   "y": 2.35,
+   "phase": 200,
+   "speed": 3.2,
+   "scale": 1.4,
+   "turn": 10
+  },
+  {
+   "r": 1.3,
+   "y": 0.2,
+   "phase": 335,
+   "speed": -3.0,
+   "scale": 1.3,
+   "turn": -15
+  },
+  {
+   "r": 2.7,
+   "y": 1.2,
+   "phase": 262,
+   "speed": 2.4,
+   "scale": 1.8,
+   "turn": 5
+  },
+  {
+   "r": 2.9,
+   "y": 1.9,
+   "phase": 290,
+   "speed": -2.0,
+   "scale": 2.0,
+   "turn": 20
+  },
+  {
+   "r": 1.7,
+   "y": -0.1,
+   "phase": 245,
+   "speed": 3.4,
+   "scale": 1.1,
+   "turn": -8
+  },
+  {
+   "r": 2.7,
+   "y": 0.7,
+   "phase": 305,
+   "speed": -1.7,
+   "scale": 1.5,
+   "turn": 12
+  },
+  {
+   "r": 1.4,
+   "y": 2.8,
+   "phase": 240,
+   "speed": 2.8,
+   "scale": 0.9,
+   "turn": -20
+  },
+  {
+   "r": 3.2,
+   "y": 1.5,
+   "phase": 310,
+   "speed": 1.9,
+   "scale": 1.6,
+   "turn": 4
+  },
+  {
+   "r": 2.0,
+   "y": 0.35,
+   "phase": 250,
+   "speed": -2.6,
+   "scale": 1.0,
+   "turn": 15
+  },
+  {
+   "r": 2.4,
+   "y": 2.2,
+   "phase": 15,
+   "speed": 2.2,
+   "scale": 1.2,
+   "turn": -6
+  }
+ ]
+}
