@@ -1,0 +1,34 @@
+{
+  "availability": [
+    {
+      "end": "17:00",
+      "label": "Research & AI chats",
+      "start": "14:00",
+      "weekday": "Tue"
+    },
+    {
+      "end": "18:00",
+      "label": "Monolito & open collaboration",
+      "start": "15:00",
+      "weekday": "Thu"
+    },
+    {
+      "end": "12:00",
+      "label": "Quick coffee calls (30m)",
+      "start": "10:00",
+      "weekday": "Fri"
+    }
+  ],
+  "items": [
+    {
+      "color": "#ea8c2c",
+      "date": "2027-03-20",
+      "detail": "Southern Hemisphere season change",
+      "kind": "season",
+      "time": "",
+      "title": "Autumn Equinox · Outono"
+    }
+  ],
+  "timezone": "America/Sao_Paulo (UTC-3)",
+  "updated": "2026-12-25"
+}
